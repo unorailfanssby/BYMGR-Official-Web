@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Balai Yasa Kertas Margorejo Official Website</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
+background-size:400% 400%;
+animation:bg 12s ease infinite;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+padding:20px;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.card{
+width:100%;
+max-width:520px;
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(15px);
+padding:35px;
+border-radius:22px;
+box-shadow:0 15px 35px rgba(0,0,0,.35);
+text-align:center;
+color:#fff;
+animation:fade .8s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+h1{
+font-size:30px;
+font-weight:700;
+line-height:1.4;
+margin-bottom:15px;
+}
+
+.subtitle{
+font-size:15px;
+line-height:1.8;
+color:#f3f3f3;
+margin-bottom:25px;
+}
+
+.main-btn{
+width:100%;
+padding:16px;
+border:none;
+border-radius:14px;
+background:#38bdf8;
+color:white;
+font-size:17px;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+.main-btn:hover{
+background:#0ea5e9;
+transform:translateY(-2px);
+}
+
+.menu{
+display:none;
+margin-top:20px;
+animation:fade .4s;
+}
+
+.menu button{
+width:100%;
+padding:14px;
+margin:8px 0;
+border:none;
+border-radius:12px;
+background:white;
+font-size:15px;
+font-weight:600;
+cursor:pointer;
+transition:.25s;
+}
+
+.menu button:hover{
+background:#dbeafe;
+transform:scale(1.02);
+}
+
+footer{
+margin-top:25px;
+font-size:13px;
+color:#f1f1f1;
+opacity:.9;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>
+Balai Yasa Kertas Margorejo<br>
+Official Website
+</h1>
+
+<div class="subtitle">
+Pusat Unduhan Pola Papercraft Kereta Api Indonesia Skala 1:76 Yang Mudah Dibuat.
+<br><br>
+Silakan pilih kategori papercraft yang ingin Anda unduh.
+</div>
+
+<button class="main-btn" onclick="toggleMenu()">
+📥 Download Pola Papercraft
+</button>
+
+<div class="menu" id="menu">
+
+<button onclick="window.open('https://drive.google.com/folderview?id=1WYjTPl6QUn4AQF-57G_hab7rMrImfrwe','_blank')">
+🚂 CC 201 & BB 203
+</button>
+
+<button onclick="window.open('https://drive.google.com/folderview?id=1WaHMPmp0wgUnrfRl3q_VUEAj6nYl_zqf','_blank')">
+🚂 CC 203
+</button>
+
+<button onclick="window.open('https://drive.google.com/folderview?id=1Wb7jDMw7gvZBemWDc9Kq2tXq9IssV1ZN','_blank')">
+🚂 CC 204
+</button>
+
+<button onclick="window.open('https://drive.google.com/folderview?id=1b1gZ746_u-YtATYVNBKQrQo6wFChMTxJ','_blank')">
+🚂 CC 206
+</button>
+
+<button onclick="window.open('https://drive.google.com/folderview?id=1WebhUtxOklNeIYlf7PkxryrO4kutVMsu','_blank')">
+🚃 KERETA SET
+</button>
+
+<button onclick="window.open('https://drive.google.com/folderview?id=1WgYMwzVALSul84jvBbd9xXLoQSvp_GAJ','_blank')">
+🚃 GERBONG SET
+</button>
+
+</div>
+
+<footer>
+© 2026 Bymgr Production<br>
+All Rights Reserved
+</footer>
+
+</div>
+
+<script>
+
+function toggleMenu(){
+
+const menu=document.getElementById("menu");
+
+if(menu.style.display==="block"){
+menu.style.display="none";
+}else{
+menu.style.display="block";
+}
+
+}
+
+</script>
+
+</body>
+</html>
