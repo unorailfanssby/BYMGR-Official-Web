@@ -1,198 +1,2291 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Balai Yasa Kertas Margorejo Official Website</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<meta name="description" content="Pusat Unduhan Pola Papercraft Kereta Api Indonesia Skala 1:76">
+
+<meta name="theme-color" content="#0f172a">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 
 *{
+
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:'Poppins',sans-serif;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
 }
 
 body{
-background:linear-gradient(135deg,#0f172a,#1e3a8a,#2563eb);
-background-size:400% 400%;
-animation:bg 12s ease infinite;
-display:flex;
-justify-content:center;
-align-items:center;
-min-height:100vh;
-padding:20px;
+
+font-family:'Poppins',sans-serif;
+background:#eef3f9;
+color:#222;
+transition:.3s;
+
 }
 
-@keyframes bg{
-0%{background-position:0% 50%;}
-50%{background-position:100% 50%;}
-100%{background-position:0% 50%;}
+body.dark{
+
+background:#0f172a;
+color:#fff;
+
+}
+
+a{
+
+text-decoration:none;
+
+}
+
+img{
+
+max-width:100%;
+
+}
+
+.container{
+
+width:100%;
+max-width:1200px;
+margin:auto;
+padding:20px;
+
+}
+
+header{
+
+background:linear-gradient(135deg,#0066cc,#00aaff);
+color:white;
+padding:35px 20px;
+border-radius:20px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.15);
+
+}
+
+header h1{
+
+font-size:34px;
+margin-bottom:10px;
+
+}
+
+header p{
+
+font-size:16px;
+opacity:.95;
+
+}
+
+.topbar{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:15px;
+margin:20px 0;
+flex-wrap:wrap;
+
+}
+
+.search-box{
+
+flex:1;
+
+}
+
+.search-box input{
+
+width:100%;
+padding:14px 18px;
+border:none;
+border-radius:12px;
+font-size:15px;
+box-shadow:0 5px 12px rgba(0,0,0,.12);
+
+}
+
+.theme-btn{
+
+background:#222;
+color:white;
+border:none;
+padding:14px 20px;
+border-radius:12px;
+cursor:pointer;
+font-weight:600;
+
+}
+
+body.dark .theme-btn{
+
+background:white;
+color:#111;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+margin-top:25px;
+
 }
 
 .card{
-width:100%;
-max-width:520px;
-background:rgba(255,255,255,.12);
-backdrop-filter:blur(15px);
-padding:35px;
-border-radius:22px;
-box-shadow:0 15px 35px rgba(0,0,0,.35);
-text-align:center;
-color:#fff;
-animation:fade .8s ease;
-}
 
-@keyframes fade{
-from{
-opacity:0;
-transform:translateY(20px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
-}
-
-h1{
-font-size:30px;
-font-weight:700;
-line-height:1.4;
-margin-bottom:15px;
-}
-
-.subtitle{
-font-size:15px;
-line-height:1.8;
-color:#f3f3f3;
-margin-bottom:25px;
-}
-
-.main-btn{
-width:100%;
-padding:16px;
-border:none;
-border-radius:14px;
-background:#38bdf8;
-color:white;
-font-size:17px;
-font-weight:600;
-cursor:pointer;
-transition:.3s;
-}
-
-.main-btn:hover{
-background:#0ea5e9;
-transform:translateY(-2px);
-}
-
-.menu{
-display:none;
-margin-top:20px;
-animation:fade .4s;
-}
-
-.menu button{
-width:100%;
-padding:14px;
-margin:8px 0;
-border:none;
-border-radius:12px;
 background:white;
-font-size:15px;
-font-weight:600;
-cursor:pointer;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.12);
 transition:.25s;
+
 }
 
-.menu button:hover{
+.card:hover{
+
+transform:translateY(-6px);
+
+}
+
+body.dark .card{
+
+background:#1e293b;
+
+}
+
+.preview{
+
+height:180px;
+display:flex;
+justify-content:center;
+align-items:center;
 background:#dbeafe;
-transform:scale(1.02);
+font-size:18px;
+font-weight:bold;
+color:#555;
+
+}
+
+body.dark .preview{
+
+background:#334155;
+color:#ddd;
+
+}
+
+.card-content{
+
+padding:20px;
+
+}
+
+.card h2{
+
+font-size:22px;
+margin-bottom:10px;
+
+}
+
+.card p{
+
+font-size:14px;
+margin-bottom:20px;
+opacity:.8;
+
+}
+
+.btn{
+
+display:inline-block;
+width:100%;
+text-align:center;
+padding:13px;
+border-radius:10px;
+background:#0ea5e9;
+color:white;
+font-weight:600;
+transition:.25s;
+
+}
+
+.btn:hover{
+
+background:#0284c7;
+
+}
+
+.section{
+
+display:none;
+
+}
+
+.active{
+
+display:block;
+
+}
+
+.back{
+
+background:#555;
+margin-top:20px;
+
 }
 
 footer{
-margin-top:25px;
-font-size:13px;
-color:#f1f1f1;
-opacity:.9;
+
+margin-top:40px;
+text-align:center;
+padding:30px;
+font-size:14px;
+opacity:.8;
+
+}
+
+@media(max-width:768px){
+
+header h1{
+
+font-size:26px;
+
+}
+
+.topbar{
+
+flex-direction:column;
+
+}
+
+.theme-btn{
+
+width:100%;
+
+}
+
 }
 
 </style>
-</head>
 
+</head>
 <body>
+
+<div class="container">
+
+<header>
+
+<h1>🚂 Balai Yasa Kertas Margorejo</h1>
+
+<p>
+Official Website
+</p>
+
+<br>
+
+<p>
+Pusat Unduhan Pola Papercraft Kereta Api Indonesia
+<br>
+Skala 1 : 76
+</p>
+
+</header>
+
+<div class="topbar">
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="🔍 Cari Lokomotif, Kereta, atau Gerbong..."
+onkeyup="searchCard()">
+
+</div>
+
+<button
+class="theme-btn"
+onclick="toggleTheme()">
+
+🌙 Dark Mode
+
+</button>
+
+</div>
+
+<!-- ===========================
+MENU UTAMA
+============================ -->
+
+<div
+id="home"
+class="active">
+
+<div class="grid">
+
+<!-- LOKOMOTIF -->
 
 <div class="card">
 
+<div class="preview">
+
+🚂
+
+<br><br>
+
+Preview
+Segera Hadir
+
+</div>
+
+<div class="card-content">
+
+<h2>Lokomotif</h2>
+
+<p>
+
+Kumpulan Pola Papercraft
+Lokomotif Kereta Api Indonesia
+
+</p>
+
+<a
+href="#"
+class="btn"
+onclick="showSection('lokomotif')">
+
+Lihat Koleksi
+
+</a>
+
+</div>
+
+</div>
+
+<!-- RANGKAIAN -->
+
+<div class="card">
+
+<div class="preview">
+
+🚃
+
+<br><br>
+
+Preview
+Segera Hadir
+
+</div>
+
+<div class="card-content">
+
+<h2>Rangkaian Kereta</h2>
+
+<p>
+
+Kereta Penumpang,
+Gerbong Barang,
+dan Sarana.
+
+</p>
+
+<a
+href="#"
+class="btn"
+onclick="showSection('rangkaian')">
+
+Lihat Koleksi
+
+</a>
+
+</div>
+
+</div>
+
+<!-- LOKO ANIMASI -->
+
+<div class="card">
+
+<div class="preview">
+
+🎬
+
+<br><br>
+
+Preview
+Segera Hadir
+
+</div>
+
+<div class="card-content">
+
+<h2>Loko Animasi</h2>
+
+<p>
+
+Kumpulan Papercraft
+Lokomotif Animasi.
+
+</p>
+
+<a
+href="#"
+class="btn"
+onclick="showSection('animasi')">
+
+Lihat Koleksi
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<br>
+
+<div
+style="
+text-align:center;
+margin-top:25px;
+">
+
+<h2>
+
+📊 Statistik Koleksi
+
+</h2>
+
+<br>
+
+<p>
+
+🚂 Lokomotif :
+<span id="totalLoko">
+
+8
+
+</span>
+
+</p>
+
+<br>
+
+<p>
+
+🚃 Rangkaian :
+
+<span id="totalKereta">
+
+3
+
+</span>
+
+</p>
+
+<br>
+
+<p>
+
+📄 Total Koleksi :
+
+<span id="totalSemua">
+
+11
+
+</span>
+
+</p>
+
+</div>
+
+</div>
+
+<!-- ===========================
+MENU LOKOMOTIF
+============================ -->
+
+<div
+id="lokomotif"
+class="section">
+
 <h1>
-Balai Yasa Kertas Margorejo<br>
-Official Website
+
+🚂 Lokomotif
+
 </h1>
 
-<div class="subtitle">
-Pusat Unduhan Pola Papercraft Kereta Api Indonesia Skala 1:76 Yang Mudah Dibuat.
+<br>
+
+<p>
+
+Silakan pilih jenis lokomotif.
+
+</p>
+
+<br>
+
+<div class="grid">
+<!-- =====================================================
+BB 203
+====================================================== -->
+
+<div id="bb203" class="section">
+
+<h1>🚂 BB 203</h1>
+
+<p>Pilih seri BB 203.</p>
+
+<br>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="preview">
+
+🚂
+
 <br><br>
-Silakan pilih kategori papercraft yang ingin Anda unduh.
-</div>
 
-<button class="main-btn" onclick="toggleMenu()">
-📥 Download Pola Papercraft
-</button>
-
-<div class="menu" id="menu">
-
-<button onclick="window.open('https://drive.google.com/folderview?id=1WYjTPl6QUn4AQF-57G_hab7rMrImfrwe','_blank')">
-🚂 CC 201 & BB 203
-</button>
-
-<button onclick="window.open('https://drive.google.com/folderview?id=1WaHMPmp0wgUnrfRl3q_VUEAj6nYl_zqf','_blank')">
-🚂 CC 203
-</button>
-
-<button onclick="window.open('https://drive.google.com/folderview?id=1Wb7jDMw7gvZBemWDc9Kq2tXq9IssV1ZN','_blank')">
-🚂 CC 204
-</button>
-
-<button onclick="window.open('https://drive.google.com/folderview?id=1b1gZ746_u-YtATYVNBKQrQo6wFChMTxJ','_blank')">
-🚂 CC 206
-</button>
-
-<button onclick="window.open('https://drive.google.com/folderview?id=1WebhUtxOklNeIYlf7PkxryrO4kutVMsu','_blank')">
-🚃 KERETA SET
-</button>
-
-<button onclick="window.open('https://drive.google.com/folderview?id=1WgYMwzVALSul84jvBbd9xXLoQSvp_GAJ','_blank')">
-🚃 GERBONG SET
-</button>
+BB 203
 
 </div>
 
-<footer>
-© 2026 Bymgr Production<br>
-All Rights Reserved
+
+<div class="card-content">
+
+<h2>BB 203</h2>
+
+<p>
+Kumpulan pola lokomotif BB 203.
+</p>
+
+
+<a
+href="#"
+class="btn"
+onclick="showSection('bb203koleksi')">
+
+Lihat Koleksi
+
+</a>
+
+
+</div>
+
+</div>
+
+</div>
+
+
+<br>
+
+<button
+class="btn back"
+onclick="showSection('lokomotif')">
+
+⬅ Kembali
+
+</button>
+
+</div>
+
+
+
+<!-- =====================================================
+BB 203 KOLEKSI
+====================================================== -->
+
+<div id="bb203koleksi" class="section">
+
+<h1>🚂 Koleksi BB 203</h1>
+
+<p>Pilih pola yang ingin diunduh.</p>
+
+<br>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>BB 203</h2>
+
+
+<p>
+Lokomotif BB 203.
+</p>
+
+
+<a
+href="https://drive.google.com/file/d/11Cd7tYjYzH2UZOkvPCOy1Z4T_66RZnwC/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<br>
+
+<button
+class="btn back"
+onclick="showSection('bb203')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+CC 201
+====================================================== -->
+
+<div id="cc201" class="section">
+
+<h1>🚂 CC 201</h1>
+
+<p>Pilih seri CC 201.</p>
+
+<br>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🚂
+
+<br><br>
+
+CC 201
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>CC 201</h2>
+
+
+<p>
+Kumpulan pola lokomotif CC 201.
+</p>
+
+
+<a
+href="#"
+class="btn"
+onclick="showSection('cc201koleksi')">
+
+Lihat Koleksi
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('lokomotif')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+CC 201 KOLEKSI
+====================================================== -->
+
+<div id="cc201koleksi" class="section">
+
+
+<h1>🚂 Koleksi CC 201</h1>
+
+
+<p>Pilih pola yang ingin diunduh.</p>
+
+
+<br>
+
+
+<div class="grid">
+
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 201 93 01R MDN</h2>
+
+
+<p>
+GE U18C.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/1vntf05FX-XApFA0YDFxkrHK_K_yKHmJH/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 201 89 15 SDT Wumbo</h2>
+
+
+<p>
+GE U18C.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/1Wj8MHMWMZhBQvk63wGJsikOwan0YLsqc/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 201 89 15 SDT NEW LOOK</h2>
+
+
+<p>
+GE U18C.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/1bUM3Zxzee1QtQ6hg_ZVZFpmIwNFTwB1A/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 201 ALBINO</h2>
+
+
+<p>
+GE U18C.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/1bUM3Zxzee1QtQ6hg_ZVZFpmIwNFTwB1A/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 201 MBG GEN 1</h2>
+
+
+<p>
+GE U18C.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/1QvmyLFukI9wUm0AStAIqzYXaHgtfRkUm/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 201 MBG GEN 2</h2>
+
+
+<p>
+GE U18C.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/1QvmyLFukI9wUm0AStAIqzYXaHgtfRkUm/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('cc201')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+<!-- ===========================
+CC 202
+============================ -->
+
+<div class="card">
+
+<div class="preview">
+
+🚧
+
+<br><br>
+
+COMING SOON
+
+</div>
+
+<div class="card-content">
+
+<h2>CC 202</h2>
+
+<p>
+
+Segera Hadir
+
+</p>
+
+<button
+class="btn"
+disabled>
+
+COMING SOON
+
+</button>
+
+</div>
+
+</div>
+
+<!-- =====================================================
+CC 203
+====================================================== -->
+
+<div id="cc203" class="section">
+
+<h1>🚂 CC 203</h1>
+
+<p>Pilih seri CC 203.</p>
+
+<br>
+
+<div class="grid">
+
+<div class="card">
+
+<div class="preview">
+
+🚂
+
+<br><br>
+
+CC 203
+
+</div>
+
+
+<div class="card-content">
+
+<h2>CC 203 PT. TEL</h2>
+
+<p>
+Kumpulan pola CC 203 PT. TEL.
+</p>
+
+
+<a
+href="#"
+class="btn"
+onclick="showSection('cc203pttel')">
+
+Lihat Koleksi
+
+</a>
+
+
+</div>
+
+</div>
+
+
+<div class="card">
+
+<div class="preview">
+
+🚧
+
+<br><br>
+
+Coming Soon
+
+</div>
+
+
+<div class="card-content">
+
+<h2>COMING SOON</h2>
+
+<p>
+Kategori berikutnya akan segera hadir.
+</p>
+
+
+<button
+class="btn"
+disabled>
+
+COMING SOON
+
+</button>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('lokomotif')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+
+
+<!-- =====================================================
+CC 203 PT. TEL
+====================================================== -->
+
+<div id="cc203pttel" class="section">
+
+<h1>🚂 CC 203 PT. TEL</h1>
+
+<p>Pilih pola yang ingin diunduh.</p>
+
+<br>
+
+
+<div class="grid">
+
+
+<!-- POLA 1 -->
+
+<div class="card">
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>CC 203 01 03 TNK</h2>
+
+
+<p>
+GE U20C.
+</p>
+
+
+<a
+href="https://drive.google.com/file/d/1bligwByFLMSCC4CziWe9cDtwdOSb8ogW/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+</div>
+
+
+
+<!-- POLA 2 -->
+
+<div class="card">
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>CC 203 33R</h2>
+
+
+<p>
+GE U20C.
+</p>
+
+
+<a
+href="https://drive.google.com/file/d/1YVNF7KFtAuw9v6kN-VOM-9tw0gucFY-t/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+</div>
+
+
+
+<!-- POLA 3 -->
+
+<div class="card">
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>CC 203 31</h2>
+
+
+<p>
+GE U20C.
+</p>
+
+
+<a
+href="https://drive.google.com/file/d/1YYj-jPtuOdlXecXgsbZ2SyLWrRkiw2UN/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('cc203')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+<!-- =====================================================
+CC 204
+====================================================== -->
+
+<div id="cc204" class="section">
+
+<h1>🚂 CC 204</h1>
+
+<p>Pilih tipe CC 204.</p>
+
+<br>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+<div class="preview">
+
+🚂
+
+<br><br>
+
+GE C18MMI
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>CC 204 Hidung Kotak</h2>
+
+
+<p>
+Tipe GE C18MMI.
+</p>
+
+
+<a
+href="#"
+class="btn"
+onclick="showSection('cc204c18mmi')">
+
+Lihat Koleksi
+
+</a>
+
+
+</div>
+
+</div>
+
+
+
+
+<div class="card">
+
+<div class="preview">
+
+🚂
+
+<br><br>
+
+GE C20EMP
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>CC 204 Aerodinamis</h2>
+
+
+<p>
+Tipe GE C20EMP.
+</p>
+
+
+<a
+href="#"
+class="btn"
+onclick="showSection('cc204c20emp')">
+
+Lihat Koleksi
+
+</a>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('lokomotif')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+
+
+
+<!-- =====================================================
+CC 204 GE C18MMI
+====================================================== -->
+
+<div id="cc204c18mmi" class="section">
+
+
+<h1>🚂 CC 204 Hidung Kotak</h1>
+
+
+<p>Tipe GE C18MMI.</p>
+
+
+<br>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 204 03 01 PWT</h2>
+
+
+<p>
+GE C18MMi.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/1WgaNfXkvbLDokA7Fhf5Jji0aU9Q_9pIN/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+
+</div>
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 204 03 02 PWT</h2>
+
+
+<p>
+GE C18MMi.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/1ERTFGAnPy8VMNS7XPSSndDB-Mb2SQrRZ/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('cc204')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+CC 204 GE C20EMP
+====================================================== -->
+
+<div id="cc204c20emp" class="section">
+
+
+<h1>🚂 CC 204 Aerodinamis</h1>
+
+
+<p>Tipe GE C20EMP.</p>
+
+
+<br>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>CC 204 11 08 KPT</h2>
+
+
+<p>
+Lokomotif CC 204 Aerodinamis.
+</p>
+
+
+
+<a
+href="LINK_GOOGLE_DRIVE_CC204_11_08_KPT"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('cc204')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+<!-- =====================================================
+CC 205
+====================================================== -->
+
+<div class="card">
+
+<div class="preview">
+
+🚧
+
+<br><br>
+
+Coming Soon
+
+</div>
+
+
+<div class="card-content">
+
+<h2>CC 205</h2>
+
+<p>
+Pola CC 205 sedang dalam proses pembuatan.
+</p>
+
+
+<button
+class="btn"
+disabled>
+
+COMING SOON
+
+</button>
+
+
+</div>
+
+</div>
+
+<!-- =====================================================
+CC 206
+====================================================== -->
+
+<div class="card">
+
+<div class="preview">
+
+🚧
+
+<br><br>
+
+Coming Soon
+
+</div>
+
+
+<div class="card-content">
+
+<h2>CC 206</h2>
+
+<p>
+Pola CC 206 sedang dalam proses pembuatan.
+</p>
+
+
+<button
+class="btn"
+disabled>
+
+COMING SOON
+
+</button>
+
+
+</div>
+
+</div>
+
+<!-- =====================================================
+LOKO ANIMASI
+====================================================== -->
+
+<div id="animasi" class="section">
+
+<h1>🎬 Loko Animasi</h1>
+
+<p>Pilih pola Loko Animasi.</p>
+
+<br>
+
+<div class="grid">
+
+
+<div class="card">
+
+<div class="preview">
+
+🎬
+
+<br><br>
+
+Loko Animasi
+
+</div>
+
+
+<div class="card-content">
+
+<h2>Loko Animasi</h2>
+
+<p>
+Kumpulan pola lokomotif animasi.
+</p>
+
+
+<a
+href="#"
+class="btn"
+onclick="showSection('animasikoleksi')">
+
+Lihat Koleksi
+
+</a>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+
+<br>
+
+<button
+class="btn back"
+onclick="showSection('lokomotif')">
+
+⬅ Kembali
+
+</button>
+
+</div>
+
+
+
+<!-- =====================================================
+KOLEKSI LOKO ANIMASI
+====================================================== -->
+
+<div id="animasikoleksi" class="section">
+
+<h1>🎬 Koleksi Loko Animasi</h1>
+
+<p>Pilih pola yang ingin diunduh.</p>
+
+<br>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>Loko Animasi 01</h2>
+
+
+<p>
+Pola Loko Animasi.
+</p>
+
+
+<a
+href="https://drive.google.com/file/d/11ayocfY20jQW_iQVHiMPoGZr_m2Iftxd/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('animasi')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+<!-- =====================================================
+KERETA SET
+====================================================== -->
+
+<div id="keretaset" class="section">
+
+<h1>🚃 Kereta Penumpang</h1>
+
+<p>Pilih rangkaian kereta yang ingin diunduh.</p>
+
+<br>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🚃
+
+<br><br>
+
+Kereta Set
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>Koleksi Kereta Set</h2>
+
+
+<p>
+Kumpulan pola rangkaian kereta api.
+</p>
+
+
+<a
+href="#"
+class="btn"
+onclick="showSection('keretasetkoleksi')">
+
+Lihat Koleksi
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('menuutama')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+KOLEKSI KERETA SET
+====================================================== -->
+
+<div id="keretasetkoleksi" class="section">
+
+
+<h1>🚃 Koleksi Kereta Penumpang</h1>
+
+
+<p>Pilih rangkaian yang ingin diunduh.</p>
+
+
+<br>
+
+
+<div class="grid">
+
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>Kereta Makan + Pembangkit MBG</h2>
+
+
+<p>
+Rangkaian kereta api.
+</p>
+
+
+
+<a
+href="https://drive.google.com/file/d/17NXJvJCijM9zXye8JOj2MdRGFmvocTXw/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('keretaset')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+<!-- =====================================================
+GERBONG SET
+====================================================== -->
+
+<div id="gerbongset" class="section">
+
+<h1>🚃 Gerbong Barang</h1>
+
+<p>Pilih gerbong yang ingin diunduh.</p>
+
+<br>
+
+
+<div class="grid">
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🚃
+
+<br><br>
+
+Gerbong Bagasi
+
+</div>
+
+
+<div class="card-content">
+
+
+<h2>Gerbong Bagasi</h2>
+
+
+<p>
+Kumpulan pola gerbong bagasi kereta api.
+</p>
+
+
+<a
+href="#"
+class="btn"
+onclick="showSection('gerbongbagasi')">
+
+Lihat Koleksi
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('menuutama')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+
+
+
+
+<!-- =====================================================
+GERBONG BAGASI
+====================================================== -->
+
+<div id="gerbongbagasi" class="section">
+
+
+<h1>🚃 Gerbong Bagasi</h1>
+
+
+<p>Pilih pola yang ingin diunduh.</p>
+
+
+<br>
+
+
+<div class="grid">
+
+
+
+<div class="card">
+
+
+<div class="preview">
+
+🖼️
+
+<br><br>
+
+Preview
+
+</div>
+
+
+
+<div class="card-content">
+
+
+<h2>Gerbong Bagasi MBG</h2>
+
+
+<p>
+Gerbong bagasi kereta api Indonesia.
+</p>
+
+
+<a
+href="https://drive.google.com/file/d/18tL_3jFHSvKYgg6f6jDTwaqPXiW7D2T8/view?usp=drive_link"
+class="btn"
+target="_blank">
+
+Download
+
+</a>
+
+
+</div>
+
+
+</div>
+
+
+</div>
+
+
+<br>
+
+
+<button
+class="btn back"
+onclick="showSection('gerbongset')">
+
+⬅ Kembali
+
+</button>
+
+
+</div>
+
+<!-- =====================================================
+SARANA SET
+====================================================== -->
+
+<div class="card">
+
+<div class="preview">
+
+🚧
+
+<br><br>
+
+Coming Soon
+
+</div>
+
+
+<div class="card-content">
+
+<h2>Sarana Istimewa</h2>
+
+<p>
+Kumpulan pola sarana istimewa perkeretaapian akan segera hadir.
+</p>
+
+
+<button
+class="btn"
+disabled>
+
+COMING SOON
+
+</button>
+
+
+</div>
+
+</div>
+
+<!-- =====================================================
+INFORMASI & COPYRIGHT
+====================================================== -->
+
+<footer class="footer">
+
+<h3>
+Balai Yasa Kertas Margorejo
+</h3>
+
+<p>
+Seluruh pola papercraft tersedia gratis untuk penggunaan pribadi dan hobi.
+<br>
+Mohon tidak memperjualbelikan dalam bentuk apapun.
+</p>
+
+<p>
+© 2026 Balai Yasa Kertas Margorejo Production
+</p>
+
 </footer>
 
-</div>
-
-<script>
-
-function toggleMenu(){
-
-const menu=document.getElementById("menu");
-
-if(menu.style.display==="block"){
-menu.style.display="none";
-}else{
-menu.style.display="block";
-}
-
-}
-
-</script>
 
 </body>
+
 </html>
